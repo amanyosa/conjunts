@@ -24,3 +24,5 @@ jobs:
             **/.git*/**
             **/.github/**
             **/.claude/**
+            **/CLAUDE.md
+            **/PENDENTS.md
